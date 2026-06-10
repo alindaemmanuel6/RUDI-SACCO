@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- 
+        RUDI SACCO Website - Gallery Page
+        Features a filterable image grid and a custom lightbox for viewing photos.
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - RUDI SACCO</title>
+    
+    <!-- External Stylesheets -->
+    <link rel="stylesheet" href="assets/css/style.css">     <!-- Global styles -->
+    <link rel="stylesheet" href="assets/css/gallery.css">   <!-- Gallery specific styles -->
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>RUDI <span>SACCO</span></h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="menu-toggle">☰</div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Gallery</h1>
+            <p>Moments That Matter - RUDI SACCO in Action</p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Moments</h2>
+                <div class="underline"></div>
+            </div>
+
+            <!-- Filter Buttons: Category-based filtering (Logic in assets/js/gallery.js) -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" onclick="filterGallery('all')">All</button>
+                <button class="filter-btn" onclick="filterGallery('events')">Events</button>
+                <button class="filter-btn" onclick="filterGallery('team')">Team</button>
+                <button class="filter-btn" onclick="filterGallery('office')">Office</button>
+                <button class="filter-btn" onclick="filterGallery('projects')">Projects</button>
+            </div>
+
+            <!-- Gallery Grid: Responsive layout for images -->
+            <div class="gallery-grid">
+                <!-- Gallery Item: Click triggers the lightbox -->
+                <div class="gallery-item events" onclick="openLightbox(this)">
+                    <img src="assets/images/0zkPmKVGLoIF.jpg" alt="Annual General Meeting 2024">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h3>Annual General Meeting 2024</h3>
+                            <p>Events</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- More items follow the same structure with different category classes -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal: Fullscreen image viewer (Managed by assets/js/gallery.js) -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+        <div class="lightbox-content">
+            <img id="lightbox-image" src="" alt="">
+            <div class="lightbox-info">
+                <h3 id="lightbox-title"></h3>
+                <p id="lightbox-category"></p>
+            </div>
+        </div>
+        <!-- Lightbox Navigation Controls -->
+        <a class="lightbox-prev" onclick="prevLightbox()">&#10094;</a>
+        <a class="lightbox-next" onclick="nextLightbox()">&#10095;</a>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About RUDI SACCO</h3>
+                <p>Ruwenzori Diocese Savings and Credit Cooperative Society Limited is a church-founded financial institution dedicated to empowering communities through innovative financial services.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p><strong>Address:</strong> Kabarole Hill, Fort Portal City, Uganda</p>
+                <p><strong>Phone:</strong> +256 (0) 483 422 XXX</p>
+                <p><strong>Email:</strong> info@rudisacco.ug</p>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#" title="Facebook">f</a>
+                    <a href="#" title="Twitter">𝕏</a>
+                    <a href="#" title="LinkedIn">in</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 RUDI SACCO. All rights reserved. | Empowering Communities Through Savings & Credit</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="assets/js/main.js"></script>     <!-- Global JS -->
+    <script src="assets/js/gallery.js"></script>  <!-- Gallery specific JS (Filter & Lightbox) -->
+    
+    <!-- Back to Top Button -->
+    <button onclick="topFunction()" id="backToTop" title="Go to top">↑</button>
+</body>
+</html>

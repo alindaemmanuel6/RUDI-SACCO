@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- 
+        RUDI SACCO Website - Services Page
+        Showcases financial products using an interactive tabbed interface.
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - RUDI SACCO</title>
+    
+    <!-- External Stylesheets -->
+    <link rel="stylesheet" href="assets/css/style.css">      <!-- Global styles -->
+    <link rel="stylesheet" href="assets/css/services.css">  <!-- Services specific styles -->
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>RUDI <span>SACCO</span></h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="menu-toggle">☰</div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Services</h1>
+            <p>Comprehensive Financial Solutions for Your Success</p>
+        </div>
+    </section>
+
+    <!-- Services Section: Interactive Tabs for different service categories -->
+    <section class="services-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>What We Offer</h2>
+                <div class="underline"></div>
+            </div>
+
+            <!-- Tab Navigation: Buttons to switch between categories -->
+            <div class="tabs">
+                <button class="tab-button active" onclick="showTab('savings')">Savings</button>
+                <button class="tab-button" onclick="showTab('loans')"> Loans</button>
+                <button class="tab-button" onclick="showTab('special')"> Special Programs</button>
+                <button class="tab-button" onclick="showTab('advisory')">Advisory</button>
+            </div>
+
+            <!-- Tab Contents: Actual service cards for each category -->
+            <div class="tab-contents">
+                <!-- Savings Tab Content -->
+                <div id="savings" class="tab-content active">
+                    <div class="savings-intro">
+                        <p>Choose the savings plan that fits your life. RUDI SACCO offers flexible accounts for everyday saving, school fees preparation, retirement planning, and emergency funds.</p>
+                    </div>
+                    <div class="services-grid">
+                        <!-- Service Card -->
+                        <div class="service-card">
+                            <div class="service-icon"></div>
+                            <h3>Regular Savings Account</h3>
+                            <p>Build your financial foundation with our flexible savings accounts. Earn competitive interest rates.</p>
+                            <ul class="service-features">
+                                <li>✓ Competitive Interest Rates</li>
+                                <li>✓ Flexible Withdrawal Options</li>
+                            </ul>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon"></div>
+                            <h3>Junior Savings Plan</h3>
+                            <p>Help young members develop strong saving habits with a children-focused plan that rewards regular deposits.</p>
+                            <ul class="service-features">
+                                <li>✓ Low minimum balance</li>
+                                <li>✓ Education saving incentives</li>
+                            </ul>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon"></div>
+                            <h3>Emergency Savings Cushion</h3>
+                            <p>Create a safety net with a dedicated savings account designed for unexpected expenses and rainy-day needs.</p>
+                            <ul class="service-features">
+                                <li>✓ Easy access in emergencies</li>
+                                <li>✓ Encourages consistent savings</li>
+                            </ul>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon"></div>
+                            <h3>Senior Member Savings</h3>
+                            <p>Reward long-term members with a savings plan that offers higher returns and stability for retirement savings.</p>
+                            <ul class="service-features">
+                                <li>✓ Senior-friendly interest rates</li>
+                                <li>✓ Stable savings growth</li>
+                            </ul>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon"></div>
+                            <h3>Holiday Savings Scheme</h3>
+                            <p>Plan for holidays, school fees, and community celebrations with a seasonal savings scheme that helps members save smarter.</p>
+                            <ul class="service-features">
+                                <li>✓ Special goal-based incentives</li>
+                                <li>✓ Easy tracker for milestones</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Loans Tab Content -->
+                <div id="loans" class="tab-content">
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <div class="service-icon"></div>
+                            <h3>Business Growth Loans</h3>
+                            <p>Access low-cost financing designed to help small businesses expand, purchase equipment, and increase working capital.</p>
+                            <ul class="service-features">
+                                <li>✓ Flexible repayment terms</li>
+                                <li>✓ Competitive interest rates</li>
+                            </ul>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon"></div>
+                            <h3>Education & School Fees Loans</h3>
+                            <p>Support your family’s future with loans that cover school fees, books, and related education expenses.</p>
+                            <ul class="service-features">
+                                <li>✓ Fast approval process</li>
+                                <li>✓ Affordable monthly payments</li>
+                            </ul>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon"></div>
+                            <h3>Agriculture & Production Loans</h3>
+                            <p>Empower farmers and food producers with affordable credit for seeds, inputs, and seasonal operating costs.</p>
+                            <ul class="service-features">
+                                <li>✓ Crop-friendly repayment schedules</li>
+                                <li>✓ Support for value chain growth</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special Programs Tab Content -->
+                <div id="special" class="tab-content">
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <div class="service-icon"></div>
+                            <h3>Women Empowerment Fund</h3>
+                            <p>Special financing for women-led businesses and community initiatives with mentorship and training support.</p>
+                            <ul class="service-features">
+                                <li>✓ Tailored loan terms</li>
+                                <li>✓ Business skills training</li>
+                            </ul>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon"></div>
+                            <h3>Member Health & Education Support</h3>
+                            <p>Assist members with targeted funding for health emergencies and school fees through dedicated support programs.</p>
+                            <ul class="service-features">
+                                <li>✓ Affordable support credit</li>
+                                <li>✓ Priority application review</li>
+                            </ul>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon"></div>
+                            <h3>Youth Enterprise Program</h3>
+                            <p>Kickstart young entrepreneurs with grants, training, and startup support designed for youth-led innovations.</p>
+                            <ul class="service-features">
+                                <li>✓ Seed funding for ideas</li>
+                                <li>✓ Mentorship and workshops</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Advisory Tab Content -->
+                <div id="advisory" class="tab-content">
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <div class="service-icon"></div>
+                            <h3>Financial Planning Advisory</h3>
+                            <p>Receive one-on-one guidance on budgeting, savings strategies, and investment planning to grow your household wealth.</p>
+                            <ul class="service-features">
+                                <li>✓ Personalized financial assessments</li>
+                                <li>✓ Goal-based saving plans</li>
+                            </ul>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon"></div>
+                            <h3>Loan Management Support</h3>
+                            <p>Get expert advice on choosing the right loan product, managing repayments, and keeping your cooperative borrowing on track.</p>
+                            <ul class="service-features">
+                                <li>✓ Repayment schedule reviews</li>
+                                <li>✓ Debt reduction tips</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Note: Functionality is handled by assets/js/services.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About RUDI SACCO</h3>
+                <p>Ruwenzori Diocese Savings and Credit Cooperative Society Limited is a church-founded financial institution dedicated to empowering communities through innovative financial services.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p><strong>Address:</strong> Kabarole Hill, Fort Portal City, Uganda</p>
+                <p><strong>Phone:</strong> +256 (0) 483 422 XXX</p>
+                <p><strong>Email:</strong> info@rudisacco.ug</p>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#" title="Facebook">f</a>
+                    <a href="#" title="Twitter">𝕏</a>
+                    <a href="#" title="LinkedIn">in</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 RUDI SACCO. All rights reserved. | Empowering Communities Through Savings & Credit</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="assets/js/main.js"></script>      <!-- Global JS -->
+    <script src="assets/js/services.js"></script>  <!-- Services specific JS (Tab logic) -->
+    
+    <!-- Back to Top Button -->
+    <button onclick="topFunction()" id="backToTop" title="Go to top">↑</button>
+</body>
+</html>
